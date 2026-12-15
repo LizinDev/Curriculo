@@ -23,7 +23,9 @@ and resumed, a reader for Brazilian court case numbers, and
 | `tokens.css` | colors, fonts, type scale and measures |
 | `styles.css` | the screen layout |
 | `print.css` | how the page itself prints |
-| `cv/` | the text and layout of the one-page PDFs |
+| `cv/` | the text, layout and fonts of the one-page PDFs |
+| `Pedro-Henrique-Braz-Moreira-CV.pdf`, `Pedro-Henrique-Braz-Moreira-CV-EN.pdf` | the PDFs in Portuguese and English, made by `tools/gerar-pdf.py` |
+| `favicon.svg` | the tab icon |
 | `fonts/` | Anybody, Golos Text and Azeret Mono, with their OFL licenses |
 | `og-image.png`, `og-template.html` | the link-preview image and the page it was rendered from |
 | `tools/gerar-pdf.py` | makes both PDFs and stops unless each fits one page |
@@ -52,5 +54,5 @@ python3 tools/verificar-pdf.py   # needs poppler
 ## License
 
 The code (HTML structure, CSS, JavaScript and the tools) is under the
-[MIT License](LICENSE). The fonts are under the SIL Open Font License, in `fonts/`. The CV
+[MIT License](LICENSE). The fonts are under the SIL Open Font License, in `fonts/` and `cv/fonts/OFL.txt`. The CV
 itself, meaning its text, personal details and the PDFs, is not covered: all rights reserved.
