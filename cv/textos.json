@@ -6,8 +6,8 @@
     "cargo": "Controller Jurídico",
     "local": "Curitiba, PR",
     "email": "lol94430@gmail.com",
-    "revisao": "Rev. Nov 2026",
-    "resumo": "Bacharel em Direito pela PUC-PR, com atuação em controle processual e gestão de prazos cíveis para contas corporativas de alto volume, como O Boticário e BRF. Experiência anterior em Direito Médico, do Trabalho, Civil, Imobiliário e Bancário. Desenvolve automações em Python para a rotina jurídica.",
+    "revisao": "Rev. Dez 2026",
+    "resumo": "Bacharel em Direito pela PUC-PR, com atuação em controle processual e gestão de prazos cíveis para contas corporativas de alto volume, como O Boticário e BRF. Experiência anterior em Direito Médico, do Trabalho, Civil, Imobiliário e Bancário. Desenvolve automações em Python para a rotina jurídica com agentes de IA e revisão humana.",
     "secoes": { "resumo": "Resumo profissional", "experiencia": "Experiência jurídica", "competencias": "Competências", "automacao": "Automação jurídica", "formacao": "Formação e idiomas" },
     "experiencia": [
       { "cargo": "Controller Jurídico", "org": "Hasson Advogados", "nota": "área cível", "datas": "set 2025 – atual", "itens": [
@@ -30,11 +30,11 @@
       ["Atuação", "Controle de prazos, protocolo, acompanhamento processual, peças, pesquisa jurídica, relatórios"],
       ["Tribunais", "PJe, eproc, Projudi, e-SAJ"],
       ["Plataformas", "Legal One, CPJ, Pacote Office"],
-      ["Tecnologia", "Python, Selenium, openpyxl"]
+      ["Tecnologia", "Python, Selenium, openpyxl, agentes de IA (Claude Code, Codex, Gemini)"]
     ],
     "automacao": [
       ["TarefasLegalOne", "Cadastro de tarefas em lote no Legal One a partir de planilhas, com retomada e relatórios de conferência."],
-      ["Hasson Portal", "Portal de acompanhamento processual que traduz dados do DataJud e do DJEN para linguagem simples."],
+      ["Hasson Portal", "Portal de acompanhamento processual que traduz dados do DataJud e do DJEN para linguagem simples e, em piloto, controla as publicações com revisão humana."],
       ["Migração ELAW", "Transferência de processos do Gerencial ELAW para o Legal One, com mapeamento de campos e conferência."]
     ],
     "formacao": { "curso": "Bacharelado em Direito", "escola": "PUC-PR", "datas": "2020 – 2024" },
@@ -47,8 +47,8 @@
     "cargo": "Legal Controller",
     "local": "Curitiba, Brazil",
     "email": "lol94430@gmail.com",
-    "revisao": "Rev. Nov 2026",
-    "resumo": "Law graduate from PUC-PR, working in case control and civil deadline management for high-volume corporate accounts such as O Boticário and BRF. Earlier experience in Medical, Labour, Civil, Real Estate and Banking Law. Develops Python automation for legal work.",
+    "revisao": "Rev. Dec 2026",
+    "resumo": "Law graduate from PUC-PR, working in case control and civil deadline management for high-volume corporate accounts such as O Boticário and BRF. Earlier experience in Medical, Labour, Civil, Real Estate and Banking Law. Develops Python automation for legal work with AI agents and human review.",
     "secoes": { "resumo": "Professional summary", "experiencia": "Legal experience", "competencias": "Skills", "automacao": "Legal automation", "formacao": "Education and languages" },
     "experiencia": [
       { "cargo": "Legal Controller", "org": "Hasson Advogados", "nota": "civil law", "datas": "Sep 2025 – present", "itens": [
@@ -71,11 +71,11 @@
       ["Practice", "Deadline control, filing, case tracking, legal drafting, legal research, reporting"],
       ["Court systems", "PJe, eproc, Projudi, e-SAJ"],
       ["Platforms", "Legal One, CPJ, Microsoft Office"],
-      ["Technology", "Python, Selenium, openpyxl"]
+      ["Technology", "Python, Selenium, openpyxl, AI agents (Claude Code, Codex, Gemini)"]
     ],
     "automacao": [
       ["TarefasLegalOne", "Batch task entry in Legal One from spreadsheets, with resumable runs and reconciliation reports."],
-      ["Hasson Portal", "Case-tracking portal that turns DataJud and DJEN data into plain language."],
+      ["Hasson Portal", "Case-tracking portal that turns DataJud and DJEN data into plain language and, in a pilot, runs publication control with human review."],
       ["ELAW migration", "Transfer of cases from ELAW Gerencial to Legal One, with field mapping and reconciliation."]
     ],
     "formacao": { "curso": "Bachelor of Laws (LL.B.)", "escola": "PUC-PR", "datas": "2020 – 2024" },

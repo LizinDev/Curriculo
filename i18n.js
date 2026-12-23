@@ -20,7 +20,7 @@ window.CV_I18N = {
     "nav-form": "Education",
     "nav-cont": "Contact",
     "c1-role": "Legal Controller",
-    "thesis": "I run deadlines and cases for major accounts and write the <span class=\"ul\">tools</span> that automate that routine.",
+    "thesis": "I run deadlines and cases for major accounts and, with AI agents, write the <span class=\"ul\">tools</span> that automate that routine.",
     "d-valve": "More projects",
     "s1-h2": "Law and automation, integrated",
 
@@ -31,7 +31,7 @@ window.CV_I18N = {
     "ficha-foco-v": "Civil law, case control",
     "ficha-local": "Location",
     "ficha-local-v": "Curitiba, Paraná, Brazil",
-    "s1-lede": "Law graduate from PUC-PR, grounded in Civil, Labour and Medical Law. At <strong><a class=\"ilink\" href=\"https://hassonadvogados.com.br/sobre/\" target=\"_blank\" rel=\"noopener\">Hasson Advogados</a></strong>, I control deadlines and cases for accounts such as O Boticário and BRF. When a task repeats itself, I write the tool that handles it.",
+    "s1-lede": "Law graduate from PUC-PR, grounded in Civil, Labour and Medical Law. At <strong><a class=\"ilink\" href=\"https://hassonadvogados.com.br/sobre/\" target=\"_blank\" rel=\"noopener\">Hasson Advogados</a></strong>, I control deadlines and cases for accounts such as O Boticário and BRF. When a task repeats itself, I write the tool that handles it with AI agents (Claude Code, Codex, Gemini) and review what they deliver.",
 
     /* ---------- trajetória ---------- */
     "s2-h2": "Track record",
@@ -107,19 +107,19 @@ window.CV_I18N = {
     "d-p-note": "Fictitious document. The rules and names are the tool's own.",
     "d-p-out": "output: one file per range",
     "d-m-a": "see all",
-    "tool1-p": "Case-tracking portal: it turns DataJud and DJEN into plain language.",
+    "tool1-p": "Case-tracking portal: it turns DataJud and DJEN into plain language and, in a pilot, runs publication control with human review before every action.",
     "d-s3": "internal code",
     "tool2-h3": "Legal Automation",
     "tool2-p": "Enters appointments, hearings and tasks in Legal One, with a graphical interface and three modes: full hearing, defence and registration.",
     "tool3-h3": "ELAW to Legal One migration",
     "tool3-p": "Moves cases from ELAW Gerencial into the Legal One template, with field mapping and a reconciliation report.",
-    "d-ct": "Shows the commits of the last five days in the bar of Omarchy, a Linux desktop, with the history in a panel.",
+    "d-ho": "Hands tasks between AI agents in Herdr, a terminal for agents, and counts each one done only when the agent's transcript confirms it.",
     "d-s2": "public code",
     "d-au": "Gathers the usage and limits of AI agents in one Omarchy panel. Derived from Omarchy's own Agents panel.",
 
     /* ---------- competências ---------- */
     "s4-h2": "Skills in use",
-    "d-k-l": "17 skills, marked where they appear in this CV.",
+    "d-k-l": "18 skills, marked where they appear in this CV.",
     "d-k-h": "Skills used",
     "d-k-c": "Skills by position and in the projects",
     "d-m4": "Projects",
@@ -135,6 +135,7 @@ window.CV_I18N = {
     "d-mx-35": "Reports",
     "d-mx-36": "Client support",
     "d-mx-4": "Code",
+    "d-mx-40": "AI agents",
     "d-k-a": "Open a skill to read the passage.",
     "d-k-o": "Also: Microsoft Office.",
 
@@ -157,7 +158,7 @@ window.CV_I18N = {
     "c-email": "Email",
     "d-end": "End of page. Exit code 0.",
     "mast-place": "Curitiba, Brazil",
-    "mast-rev": "Rev. Nov 2026",
+    "mast-rev": "Rev. Dec 2026",
     "d-src": "Source of this page"
   },
 

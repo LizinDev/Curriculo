@@ -33,7 +33,7 @@ CASOS = (
     ("texto do cargo mudou só em inglês", COMP, "i18n.js", "Procedural deadlines for a", "Procedural tasks for a"),
     ("contagem de projetos", COMP, "index.html", "<b>6</b>", "<b>9</b>"),
     ("total da coluna", COMP, "index.html", '<b class="disp">10</b>', '<b class="disp">11</b>'),
-    ("frase da seção em inglês", COMP, "i18n.js", '"17 skills', '"18 skills'),
+    ("frase da seção em inglês", COMP, "i18n.js", '"18 skills', '"19 skills'),
     ("conclusão do curso", PDF, "index.html", "Concluído em 2024", "Concluído em 2023"),
     ("data de emprego no site", PDF, "index.html", "Desde set 2025", "Desde set 2024"),
     ("data de emprego em inglês", PDF, "i18n.js", "May 2023 to Sep 2024", "May 2022 to Sep 2024"),
