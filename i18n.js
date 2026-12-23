@@ -53,7 +53,7 @@ window.CV_I18N = {
     "c1-b1": "Procedural deadlines for a high-volume corporate portfolio.",
     "c1-b2": "Filing and tracking in PJe, eproc, Projudi and e-SAJ.",
     "c1-b3": "Managerial and procedural reports for clients.",
-    "c1-b4": "Information and workflows in Legal One and CPJ.",
+    "c1-b4": "Information and workflows in Projuris, Legal One and CPJ.",
 
     /* ---------- projetos ---------- */
     "s5-h2": "Projects",
@@ -119,7 +119,7 @@ window.CV_I18N = {
 
     /* ---------- competências ---------- */
     "s4-h2": "Skills in use",
-    "d-k-l": "18 skills, marked where they appear in this CV.",
+    "d-k-l": "19 skills, marked where they appear in this CV.",
     "d-k-h": "Skills used",
     "d-k-c": "Skills by position and in the projects",
     "d-m4": "Projects",

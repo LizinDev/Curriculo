@@ -14,7 +14,7 @@
         "Controle e gestão de prazos processuais de carteira corporativa de alto volume.",
         "Protocolo de petições e acompanhamento processual em PJe, eproc, Projudi e e-SAJ.",
         "Relatórios gerenciais e processuais periódicos para os clientes.",
-        "Gestão de informações e fluxos em Legal One e CPJ." ] },
+        "Gestão de informações e fluxos em Projuris, Legal One e CPJ." ] },
       { "cargo": "Estágio em Direito", "org": "Pacheco Sociedade de Advocacia", "nota": "", "datas": "mai 2023 – set 2024", "itens": [
         "Auxílio na elaboração de contestações e demais peças em Direito Médico.",
         "Redação de petições iniciais, de juntada e demais peças em reclamações trabalhistas.",
@@ -29,7 +29,7 @@
     "competencias": [
       ["Atuação", "Controle de prazos, protocolo, acompanhamento processual, peças, pesquisa jurídica, relatórios"],
       ["Tribunais", "PJe, eproc, Projudi, e-SAJ"],
-      ["Plataformas", "Legal One, CPJ, Pacote Office"],
+      ["Plataformas", "Legal One, Projuris, CPJ, Pacote Office"],
       ["Tecnologia", "Python, Selenium, openpyxl, agentes de IA (Claude Code, Codex, Gemini)"]
     ],
     "automacao": [
@@ -55,7 +55,7 @@
         "Control and management of procedural deadlines for a high-volume corporate portfolio.",
         "Filing of petitions and case tracking in PJe, eproc, Projudi and e-SAJ.",
         "Periodic managerial and procedural reports for clients.",
-        "Management of information and workflows in Legal One and CPJ." ] },
+        "Management of information and workflows in Projuris, Legal One and CPJ." ] },
       { "cargo": "Law Internship", "org": "Pacheco Sociedade de Advocacia", "nota": "", "datas": "May 2023 – Sep 2024", "itens": [
         "Support in drafting defences and other legal documents in Medical Law.",
         "Drafting of initial petitions, submissions and other documents in labour claims.",
@@ -70,7 +70,7 @@
     "competencias": [
       ["Practice", "Deadline control, filing, case tracking, legal drafting, legal research, reporting"],
       ["Court systems", "PJe, eproc, Projudi, e-SAJ"],
-      ["Platforms", "Legal One, CPJ, Microsoft Office"],
+      ["Platforms", "Legal One, Projuris, CPJ, Microsoft Office"],
       ["Technology", "Python, Selenium, openpyxl, AI agents (Claude Code, Codex, Gemini)"]
     ],
     "automacao": [
